@@ -1,10 +1,10 @@
 import React from "react";
 // import { } from "framer-;
 
+const founderImage = "/galangal11.jpg";
 
-// const founderImage = "/galangal1.png";
-const founderImage = 
-"https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2eeb3667-a057-4dba-98eb-18fa685ff698.png"; // Founder image URL
+// const founderImage = 
+// "https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2eeb3667-a057-4dba-98eb-18fa685ff698.png"; // Founder image URL
 // const decorativeBlob =
 //   "https://placehold.co/600x600/a9987d/ffffff?text=+"; // Decorative blob with muted gold on white background
 
@@ -14,7 +14,7 @@ const coreValuesData = [
     description:
       "We strive for the highest standard in food quality, service, and ambiance, ensuring every guest has an exceptional dining experience.",
     imgSrc:
-      "https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/26bf0d05-7f2e-44d6-829a-a3886c7423e2.png",
+      "quality.jpg",
     alt: "Excellence",
   },
   {
@@ -22,7 +22,7 @@ const coreValuesData = [
     description:
       "We offer more than just food; we create an experience with elegant design, soft lighting, and a relaxed vibe that embodies Pan-Asian dining.",
     imgSrc:
-      "https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/cda19bde-7fe0-429b-bf7b-24207775e976.png",
+      "ambiance.jpg",
     alt: "Ambiance",
   },
   {
@@ -30,7 +30,7 @@ const coreValuesData = [
     description:
       "Honoring the rich & diverse culinary culture of Asia, we incorporate authentic ingredients, recipes and techniques into our dishes.",
     imgSrc:
-      "https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1e1c1dd2-395b-460a-a8f5-60bce501254e.png",
+      "culture.jpg",
     alt: "Culture",
   },
 ];
@@ -145,65 +145,6 @@ export default function AboutUs({ includeCoreValues = true }) {
       </div>
 
       
- {/* duplicate
-<div className="max-w-7xl mx-auto mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 relative z-10">
-  {[
-    {
-      title: "Kids Friendly",
-      content: "A welcoming environment with comfortable seating and a joyful ambiance.",
-      icon: (
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor" className="w-10 h-10 mb-4">
-          <path strokeLinecap="round" strokeLinejoin="round" d="M15 14a3 3 0 1 1-6 0m9.75-2.25a8.998 8.998 0 0 1-15.5 0M12 4.5v.008" />
-        </svg>
-      ),
-    },
-    {
-      title: "Parking Available",
-      content: "Convenient parking space for a stress-free visit.",
-      icon: (
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor" className="w-10 h-10 mb-4">
-          <path strokeLinecap="round" strokeLinejoin="round" d="M16.5 6h-5a.5.5 0 0 0-.5.5v11a.5.5 0 0 0 .5.5h5a4.5 4.5 0 0 0 0-9h-4m4 0H12" />
-        </svg>
-      ),
-    },
-    {
-      title: "Veg / Non-Veg Options",
-      content: "Wide range of delicious veg & non-veg Asian dishes to enjoy.",
-      icon: (
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor" className="w-10 h-10 mb-4">
-          <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12h15m-7.5 7.5V4.5" />
-        </svg>
-      ),
-    },
-    {
-      title: "Takeaway Available",
-      content: "Order and pick up your favorite meals on the go.",
-      icon: (
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor" className="w-10 h-10 mb-4">
-          <path strokeLinecap="round" strokeLinejoin="round" d="M3 7v13h18V7M3 7l3-4h12l3 4M8 11h8" />
-        </svg>
-      ),
-    },
-  ].map(({ title, content, icon }, idx) => (
-    <div
-      key={title}
-      variants={fadeUp}
-      initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true }}
-      custom={0.7 + idx * 0.2}
-      className="bg-[#a9987d] rounded-2xl p-8 shadow-xl hover:scale-[1.03] transition-transform duration-500 cursor-default"
-      style={{ color: "#dee2e8ff" }}
-    >
-      <div className="flex flex-col items-start">
-        {icon}
-        <h2 className="text-2xl font-bold mb-3">{title}</h2>
-        <p className="leading-relaxed">{content}</p>
-      </div>
-    </div>
-  ))}
-</div> */}
-
 {/* Facilities Cards Section */}
 <div className="max-w-7xl mx-auto mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 relative z-10">
   {[
@@ -249,7 +190,6 @@ export default function AboutUs({ includeCoreValues = true }) {
 </div>
 
 
-
       {/* Core Values (conditionally rendered) */}
       {includeCoreValues && (
         <div className="max-w-7xl mx-auto mt-20 grid grid-cols-1 md:grid-cols-3 gap-12 relative z-10">
@@ -267,7 +207,7 @@ export default function AboutUs({ includeCoreValues = true }) {
               <img
                 src={imgSrc}
                 alt={alt}
-                className="w-40 h-40 mb-6 object-cover rounded-2xl shadow-md"
+                className="w-80 h-40 mb-6 object-cover rounded-xl shadow-md"
                 loading="lazy"
               />
               <h3 className="text-xl font-semibold mb-3">{title}</h3>
