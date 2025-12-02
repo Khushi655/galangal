@@ -124,6 +124,7 @@ const ContactUs = () => {
       {/* Google Maps */}
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
         {/* Kolhapur */}
+        <div style={{ width: "100%", height: "350px" }}>
         <div
           className="rounded-2xl overflow-hidden shadow-lg h-80"
           initial="hidden"
@@ -132,17 +133,6 @@ const ContactUs = () => {
           variants={fadeUp}
           custom={1.2}
         >
-          {/* <iframe
-            title="Kolapur Location"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15268.71032114175!2d74.22991183220938!3d16.691247095847405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc17e6778c7b07d%3A0x2a6d5cfc46146f33!2sKolhapur%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1688152832213!5m2!1sen!2sin"
-            width="100%"
-            height="100%"
-            loading="lazy"
-            style={{ border: 0 }}
-            allowFullScreen=""
-            referrerPolicy="no-referrer-when-downgrade"
-          ></iframe> */}
-          <div style={{ width: "100%", height: "350px" }}>
   <iframe
     title="Galangal – The Pan Asian Kitchen Location"
     src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15089.47018537559!2d74.2472294!3d16.7063402!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc10192d0d46ab7%3A0x10235e9c99b5edbf!2sGalangal%20-%20The%20Pan%20Asian%20Kitchen%20(Kolhapur)!5e0!3m2!1sen!2sin!4v1688152832213!5m2!1sen!2sin"
@@ -156,7 +146,7 @@ const ContactUs = () => {
 </div>
 
         </div>
-
+{/* https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15089.47018537559!2d74.2472294!3d16.7063402!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc10192d0d46ab7%3A0x10235e9c99b5edbf!2sGalangal%20-%20The%20Pan%20Asian%20Kitchen%20(Kolhapur)!5e0!3m2!1sen!2sin!4v1688152832213!5m2!1sen!2sin */}
         {/* Belgaum */}
         <div
           className="rounded-2xl overflow-hidden shadow-lg h-80"
@@ -166,16 +156,6 @@ const ContactUs = () => {
           variants={fadeUp}
           custom={1.4}
         >
-          {/* <iframe
-            title="Belgaum Location"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3873.936452815198!2d74.51193351410034!3d15.849702289259962!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbf3f378b5f212b%3A0x345d9110e947f4bc!2sBelgaum%2C%20Karnataka%20590001!5e0!3m2!1sen!2sin!4v1688151970932!5m2!1sen!2sin"
-            width="100%"
-            height="100%"
-            loading="lazy"
-            style={{ border: 0 }}
-            allowFullScreen=""
-            referrerPolicy="no-referrer-when-downgrade"
-          ></iframe> */}
 
  <iframe
   title="Belgaum Location"

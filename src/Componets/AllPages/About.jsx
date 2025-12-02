@@ -154,7 +154,7 @@ export default function AboutUs({ includeCoreValues = true }) {
       imgSrc: "/child.png",
     },
     {
-      title: "Parking Available",
+      title: "Parking and Valet Available",
       content: "Convenient parking space for a stress-free visit.",
       imgSrc:  "/Parking.png",
     },
