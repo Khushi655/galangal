@@ -9,7 +9,7 @@ const Navbar = () => {
       {/* Logo */}
       <div className="text-3xl font-extrabold tracking-widest text-[#948979] cursor-pointer select-none">
         <img
-          src="./logo2.png"
+          src="./logo2.webp"
           className="h-10 md:h-15"
           style={{ filter: "brightness(12)" }}
           alt="Logo"

@@ -97,7 +97,7 @@ const Footer = () => {
         {/* Logo & Description */}
         <div className="flex flex-col items-start">
           <img
-            src="./logo2.png"
+            src="./logo2.webp"
             alt="Galangal Logo"
             className="w-40 md:w-48 lg:w-56 mb-9"
           />
