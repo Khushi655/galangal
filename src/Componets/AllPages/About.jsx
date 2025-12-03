@@ -1,7 +1,7 @@
 import React from "react";
 // import { } from "framer-;
 
-const founderImage = "/galangal11.jpg";
+const founderImage = "/galangal11.webp";
 
 // const founderImage = 
 // "https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2eeb3667-a057-4dba-98eb-18fa685ff698.png"; // Founder image URL
@@ -14,7 +14,7 @@ const coreValuesData = [
     description:
       "We strive for the highest standard in food quality, service, and ambiance, ensuring every guest has an exceptional dining experience.",
     imgSrc:
-      "quality.jpg",
+      "quality.webp",
     alt: "Excellence",
   },
   {
@@ -22,7 +22,7 @@ const coreValuesData = [
     description:
       "We offer more than just food; we create an experience with elegant design, soft lighting, and a relaxed vibe that embodies Pan-Asian dining.",
     imgSrc:
-      "ambiance.jpg",
+      "ambiance.webp",
     alt: "Ambiance",
   },
   {
@@ -30,7 +30,7 @@ const coreValuesData = [
     description:
       "Honoring the rich & diverse culinary culture of Asia, we incorporate authentic ingredients, recipes and techniques into our dishes.",
     imgSrc:
-      "culture.jpg",
+      "culture.webp",
     alt: "Culture",
   },
 ];
@@ -151,22 +151,22 @@ export default function AboutUs({ includeCoreValues = true }) {
     {
       title: "Kids Friendly",
       content: "A welcoming environment with comfortable seating and a joyful ambiance.",
-      imgSrc: "/child.png",
+      imgSrc: "/child.webp",
     },
     {
       title: "Parking and Valet Available",
       content: "Convenient parking space for a stress-free visit.",
-      imgSrc:  "/Parking.png",
+      imgSrc:  "/Parking.webp",
     },
     {
       title: "Veg / Non-Veg Options",
       content: "Wide range of delicious veg & non-veg Asian dishes to enjoy.",
-      imgSrc: "/Veg and Non Veg.png",
+      imgSrc: "/Veg and Non Veg.webp",
     },
     {
       title: "Takeaway Available",
       content: "Order and pick up your favorite meals on the go.",
-      imgSrc: "/Takeaway.png",
+      imgSrc: "/Takeaway.webp",
     },
   ].map(({ title, content, imgSrc }, idx) => (
     <div

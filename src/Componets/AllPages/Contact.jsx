@@ -13,16 +13,6 @@ const fadeUp = {
 const ContactUs = () => {
   return (
     <section className="bg-white min-h-screen px-6 md:px-16 lg:px-32 py-5 text-[#192436] relative overflow-hidden">
-      
-      {/* Decorative Divider Image */}
-      {/* <div className="flex justify-center mb-12">
-        <img
-          src="/de.png" // 👈 Replace with your image path if different
-          alt="Section Divider"
-          className="w-20 h-20 opacity-100"
-        />
-      </div> */}
-
       <div
         className="max-w-7xl mx-auto mb-10"
         initial="hidden"
@@ -46,80 +36,6 @@ const ContactUs = () => {
       >
         Locations
       </h2>
-
-      {/* <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 mb-20 justify-center"> */}
-        {/* Address */}
-        {/* <div 
-          className="bg-white rounded-2xl p-8 shadow-lg cursor-default text-center"
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          variants={fadeUp}
-          custom={0.4}
-          whileHover={{
-            backgroundColor: "#192436",
-            color: "#ffffff",
-            transition: { duration: 0.3, ease: "easeOut" },
-          }}
-        >
-          <h3 className="text-2xl font-semibold mb-4">Address</h3>
-          <p>📍 VG69+XQM Galangal - The PAN Asian Kitchen,<br />Khade Bazar, Belagavi,<br />Karnataka 590001</p>
-        </div> */}
-
-        {/* Phone */}
-        {/* <div 
-          className="bg-white rounded-2xl p-8 shadow-lg cursor-default text-center"
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          variants={fadeUp}
-          custom={0.6}
-          whileHover={{
-            backgroundColor: "#192436",
-            color: "#ffffff",
-            transition: { duration: 0.3, ease: "easeOut" },
-          }}
-        >
-          <h3 className="text-2xl font-semibold mb-4">Phone</h3>
-          <p>📞 +91 98765 43210</p>
-        </div> */}
-
-        {/* Email */}
-        {/* <div 
-          className="bg-white rounded-2xl p-8 shadow-lg cursor-default text-center"
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          variants={fadeUp}
-          custom={0.8}
-          whileHover={{
-            backgroundColor: "#192436",
-            color: "#ffffff",
-            transition: { duration: 0.3, ease: "easeOut" },
-          }}
-        >
-          <h3 className="text-2xl font-semibold mb-4">Email</h3>
-          <p>✉️ hello@example.com</p>
-        </div> */}
-
-        {/* Hours */}
-        {/* <div 
-          className="bg-white rounded-2xl p-8 shadow-lg cursor-default text-center"
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          variants={fadeUp}
-          custom={1.0}
-          whileHover={{
-            backgroundColor: "#192436",
-            color: "#ffffff",
-            transition: { duration: 0.3, ease: "easeOut" },
-          }}
-        >
-          <h3 className="text-2xl font-semibold mb-4">Hours</h3>
-          <p>⏰ Mon – Fri: 9 AM – 6 PM</p>
-        </div>
-      </div> */}
 
       {/* Google Maps */}
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">

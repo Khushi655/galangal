@@ -76,7 +76,7 @@ const Homepage = () => {
         transition={{ duration: 1.2 }}
       >
         <img
-          src="/dimsum.jpg"
+          src="/dimsum.webp"
           alt="Delicious Asian Food"
           className="w-full h-full object-cover"
         />

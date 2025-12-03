@@ -82,10 +82,10 @@
 import React, { useState } from "react";
 
 const dishes = [
-  { id: 1, src: "./roll.jpg", alt: "Spicy Chicken Roll", name: "Spicy Chicken" },
-  { id: 2, src: "./veg sushi.jpg", alt: "Veg Sushi", name: "Sushi" },
-  { id: 3, src: "./veg ramen.jpg", alt: "Korean Ramen", name: "Korean Ramen" },
-  { id: 4, src: "./bau.jpg", alt: "Dimsum", name: "Dimsum" },
+  { id: 1, src: "./roll.webp", alt: "Spicy Chicken Roll", name: "Spicy Chicken" },
+  { id: 2, src: "./veg sushi.webp", alt: "Veg Sushi", name: "Sushi" },
+  { id: 3, src: "./veg ramen.webp", alt: "Korean Ramen", name: "Korean Ramen" },
+  { id: 4, src: "./bau.webp", alt: "Dimsum", name: "Dimsum" },
 ];
 
 export default function SignatureDish() {

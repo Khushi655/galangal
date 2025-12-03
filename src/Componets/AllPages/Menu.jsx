@@ -3,7 +3,7 @@ import { useState, useEffect } from "react";
 const menuData = [
   {
     category: "Soups",
-    image: "./Veg Lemon Corriender Soup online.jpg",
+    image: "./Veg Lemon Corriender Soup online.webp",
     dualItems: [
       {
         name: "Clear Soup",
@@ -45,7 +45,7 @@ const menuData = [
   },
   {
     category: "Dimsums",
-    image: "./Veg Dimsum.jpg",
+    image: "./Veg Dimsum.webp",
     items: [
       {
         name: "Mushroom & Bok Choy Dimsum",
@@ -71,7 +71,7 @@ const menuData = [
   },
   {
     category: "Sushi",
-    image: "./sushi.jpg",
+    image: "./sushi.webp",
     items: [
       // {
       //   name: "Asparagus Tempura Sushi",
@@ -102,7 +102,7 @@ const menuData = [
   },
   {
     category: "Starters",
-    image: "./Burnt Garlic Chicken.jpg",
+    image: "./Burnt Garlic Chicken.webp",
     vegItems: [
       {
         name: "Thai Basil Gobi",
@@ -236,31 +236,11 @@ const menuData = [
         // price: "₹287",
         description: "Fried chicken wings tossed in hot chilli garlic sauce."
       },
-      // {
-      //   name: "Fish in Brown Thai Sauce",
-      //   price: "₹315",
-      //   description: "Pan-fried fish in Thai brown sauce."
-      // },
-      // {
-      //   name: "Yakitori Chilli Fish",
-      //   price: "₹315",
-      //   description: "Grilled fish in yakitori sauce and chillies."
-      // },
-      // {
-      //   name: "Kongjee Crispy Lamb",
-      //   price: "₹365",
-      //   description: "Deep-fried lamb in Kongjee sauce."
-      // },
-      // {
-      //   name: "Shredded Lamb with Bell Peppers",
-      //   price: "₹365",
-      //   description: "Shredded lamb sautéed with onions and peppers."
-      // }
     ]
   },
   {
     category: "Main Course",
-    image: "./Chicken Manchurian.jpg",
+    image: "./Chicken Manchurian.webp",
     vegItems: [
       {
         name: "Thai Basil Gobi",
@@ -394,31 +374,12 @@ const menuData = [
         // price: "₹287",
         description: "Fried chicken wings tossed in hot chilli garlic sauce."
       },
-      // {
-      //   name: "Fish in Brown Thai Sauce",
-      //   price: "₹315",
-      //   description: "Pan-fried fish in Thai brown sauce."
-      // },
-      // {
-      //   name: "Yakitori Chilli Fish",
-      //   price: "₹315",
-      //   description: "Grilled fish in yakitori sauce and chillies."
-      // },
-      // {
-      //   name: "Kongjee Crispy Lamb",
-      //   price: "₹365",
-      //   description: "Deep-fried lamb in Kongjee sauce."
-      // },
-      // {
-      //   name: "Shredded Lamb with Bell Peppers",
-      //   price: "₹365",
-      //   description: "Shredded lamb sautéed with onions and peppers."
-      // }
+
     ]
   },
   {
     category: "Rice",
-    image: "./Chi Schezwan Rice.jpg",
+    image: "./Chi Schezwan Rice.webp",
     vegItems: [
       {
         name: "Thai Basil Gobi",
@@ -552,77 +513,12 @@ const menuData = [
         // price: "₹287",
         description: "Fried chicken wings tossed in hot chilli garlic sauce."
       },
-      // {
-      //   name: "Fish in Brown Thai Sauce",
-      //   price: "₹315",
-      //   description: "Pan-fried fish in Thai brown sauce."
-      // },
-      // {
-      //   name: "Yakitori Chilli Fish",
-      //   price: "₹315",
-      //   description: "Grilled fish in yakitori sauce and chillies."
-      // },
-      // {
-      //   name: "Kongjee Crispy Lamb",
-      //   price: "₹365",
-      //   description: "Deep-fried lamb in Kongjee sauce."
-      // },
-      // {
-      //   name: "Shredded Lamb with Bell Peppers",
-      //   price: "₹365",
-      //   description: "Shredded lamb sautéed with onions and peppers."
-      // }
+  
     ]
   },
-  // {
-  //   category: "Speciality Oriental Rice with Sauce",
-  //   image: "./Prawns Pot Rice.jpg",
-  //   items: [
-  //     {
-  //       name: "Chicken Triple Schezwan Rice",
-  //       description: "Aromatic fried rice and sizzlers of your choice with the fragrance of the orient casting a spell on your senses. Prawns/ Chicken/ Egg/ Veg.",
-  //       prices: {
-  //         Veg: "₹275",
-  //         Egg: "₹385",
-  //         Chicken: "₹405",
-  //         Prawns: "₹425"
-  //       }
-  //     },
-  //     {
-  //       name: "Red/ Green Thai Curry with Rice",
-  //       description: "This impressively popular offering is delicious in both variants, the red and the green. Key ingredients like galangal, kefir, lemon grass make for a very exciting palate pleaser.",
-  //       prices: {
-  //         Veg: "₹275",
-  //         Egg: "₹385",
-  //         Chicken: "₹405",
-  //         Prawns: "₹425"
-  //       }
-  //     },
-  //     {
-  //       name: "Pot Rice",
-  //       description: "Steamed aromatic rice served with a Chinese gravy of a variety of vegetables.",
-  //       prices: {
-  //         Veg: "₹275",
-  //         Egg: "₹385",
-  //         Chicken: "₹405",
-  //         Prawns: "₹425"
-  //       }
-  //     },
-  //     {
-  //       name: "Korean Fried Rice",
-  //       description: "Robustly flavoured with rich elements of multiple grains, ruffles and beans, this rice fried rice is a must-try.",
-  //       prices: {
-  //         Veg: "₹275",
-  //         Egg: "₹385",
-  //         Chicken: "₹405",
-  //         Prawns: "₹425"
-  //       }
-  //     }
-  //   ]
-  // },
   {
     category: "Noodles",
-    image: "./Prawns Burnt Garlice Noodles.jpg",
+    image: "./Prawns Burnt Garlice Noodles.webp",
     items: [
       {
         name: "Harea Noodles",
@@ -658,13 +554,8 @@ const menuData = [
   },
   {
     category: "Desserts",
-    image: "./dess.jpg",
+    image: "./dess.webp",
     items: [
-      // {
-      //   name: "Date & Coconut Pancakes",
-      //   description: "Light, fluffy pancakes with delicate layers of coconut and bright red syrup.",
-      //   price: "₹110"
-      // },
       {
         name: "Darsaan",
         description: "Deep-fried crispy dessert served with a variety of cream options for added versatility.",
